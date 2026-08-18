@@ -1,9 +1,9 @@
 
-## 🏦 Banking Transaction System
+# 🏦 Banking Transaction System
 
 A menu-driven banking application developed using Python, Pandas, and CSV that simulates common banking operations. The system allows users to create accounts, securely log in using a PIN, deposit and withdraw money, transfer funds, check balances, and view transaction history.
 
-# ✨ Features
+## ✨ Features
 🔐 Account creation and PIN-based login
 💰 Deposit and withdrawal operations
 🔄 Money transfer between accounts
@@ -16,7 +16,7 @@ A menu-driven banking application developed using Python, Pandas, and CSV that s
 
 Python | Pandas | CSV | Datetime
 
-# 🎯 Project Objective
+## 🎯 Project Objective
 
 To build a practical Python application demonstrating functions, conditional statements, loops, user input, data handling with Pandas, file management, and transaction processing.
 
